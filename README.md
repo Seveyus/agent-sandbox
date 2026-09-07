@@ -7,7 +7,7 @@ A human wrote the issues. That is all. The rest — reading the issue, writing t
 code, writing the tests, reviewing the work, opening the pull request — was done by
 a system of three scheduled agents running on [Flyte](https://www.union.ai/docs/v2/flyte/).
 
-The agents live in [**flyte-agent-loop**](https://github.com/Seveyus/flyte-agent-loop).
+The agents live in [**flyte-agent-loop**](https://github.com/unionai-oss/flyte-agent-loop).
 This repository is only their workspace.
 
 ## How it works
@@ -136,7 +136,7 @@ python -m flyte_agent_loop.deploy   # deploys the tasks and activates the crons
 ```
 
 Setup instructions are in the
-[flyte-agent-loop README](https://github.com/Seveyus/flyte-agent-loop#readme).
+[flyte-agent-loop README](https://github.com/unionai-oss/flyte-agent-loop#readme).
 
 Two things worth knowing before you start:
 
